@@ -79,7 +79,7 @@ export function Editor({ project, initialCues, csrfToken }: { project: Project; 
     setSaving(true);
     setMessage(null);
     try {
-      const normalized = normalizeCues(cues).map(({ index, ...c }) => c);
+      const normalized = normalizeCues(cues).map(({ startMs, endMs, text, words }) => ({ startMs, endMs, text, words: words ?? null }));
       const projectRes = await fetch(`/api/projects/${project.id}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json', 'x-csrf-token': csrfToken },

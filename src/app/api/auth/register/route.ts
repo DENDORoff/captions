@@ -14,7 +14,10 @@ export async function POST(request: Request) {
 
     const body = await readJson<unknown>(request);
     const input = parseOrThrow(registerSchema, body);
-    const user = await registerUser(input);
+    const user = await registerUser({
+      ...input,
+      marketingConsent: !!input.marketingConsent
+    });
     await createSession(user.id, { ipHash, userAgent: request.headers.get('user-agent') || undefined });
 
     return NextResponse.json({ ok: true, user: { id: user.id, email: user.email } });
