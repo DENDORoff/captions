@@ -41,7 +41,7 @@ export default function HomePage() {
             <div className="feature-item">
               <div className="feature-kicker">Источник</div>
               <h3>Файл или ссылка</h3>
-              <p>Загрузите MP4/WebM/MOV или вставьте ссылку на YouTube/Vimeo для привязки проекта к источнику.</p>
+              <p>Загрузите MP4/WebM/MOV или вставьте прямую ссылку на видеофайл. Импорт YouTube/Vimeo — скоро.</p>
             </div>
             <div className="feature-item">
               <div className="feature-kicker">Таймкоды</div>
@@ -151,7 +151,7 @@ export default function HomePage() {
             </div>
             <div className="faq-item">
               <h3>Какие форматы видео поддерживаются?</h3>
-              <p>Для загрузки — MP4, WebM и MOV. Для импорта по ссылке поддерживаются YouTube и Vimeo (метаданные и привязка источника).</p>
+              <p>Для загрузки — MP4, WebM и MOV. Также можно указать прямую ссылку на видеофайл. Импорт по ссылке YouTube/Vimeo планируется позже.</p>
             </div>
             <div className="faq-item">
               <h3>Где хранятся данные?</h3>

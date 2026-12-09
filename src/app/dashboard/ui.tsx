@@ -63,8 +63,8 @@ export function NewProjectForm() {
           <label htmlFor="sourceType">Источник видео</label>
           <select className="input" id="sourceType" name="sourceType" defaultValue="upload">
             <option value="upload">Загрузить файл</option>
-            <option value="youtube">Ссылка YouTube / Vimeo</option>
-            <option value="external">Другая ссылка</option>
+            <option value="youtube" disabled>Ссылка YouTube / Vimeo (скоро)</option>
+            <option value="external">Прямая ссылка на видеофайл</option>
           </select>
         </div>
         <div className="field">
